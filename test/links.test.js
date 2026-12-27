@@ -54,7 +54,10 @@ test('the old business inquiries card is gone', () => {
 	assert.doesNotMatch(html, /Business inquiries/);
 });
 
-test('the email link has a label on the stats page', () => {
-	const admin = fs.readFileSync(path.join(__dirname, '..', 'site', 'admin', 'admin.js'), 'utf8');
-	assert.match(admin, /\bemail: '[^']+'/);
+// The labels are in Megaphone (`LINKS` in `components/stream/words.ts`). A new link needs a label there too.
+test('each link has a name that Megaphone knows', () => {
+	const known = ['twitch', 'youtube', 'tiktok', 'instagram', 'chesscom', 'chesscom_tracker', 'game', 'email'];
+	const names = [...html.matchAll(/data-link="([^"$]+)"/g)].map(m => m[1]);
+	assert.ok(names.length > 5);
+	assert.deepEqual(names.filter(n => !known.includes(n)), []);
 });
