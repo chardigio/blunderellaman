@@ -1,10 +1,10 @@
-// Views and link taps for the /admin page, with no analytics server and no third party.
+// Views and link taps for the Visits page of Megaphone, with no analytics server and no third party.
 //
 // Each event is a GET of the 1x1 /t.gif with a query string. CloudFront logs every request,
 // and an hourly job in the stardust-labs repo counts these lines out of the logs. The query
 // keys (e, ref, utm_source, l) are that job's input format; change them in both places.
 //
-// Same UMD-ish shape as the admin page: CommonJS under Node so the tests load this exact file,
+// UMD-ish shape: CommonJS under Node so the tests load this exact file,
 // a global in the browser.
 (function (global) {
 	'use strict';
