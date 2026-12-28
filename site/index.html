@@ -76,7 +76,7 @@ h1{
   font-size:clamp(30px,8vw,48px);
   font-weight:800;line-height:.95;letter-spacing:-.035em;
 }
-.tag{margin:6px 0 0;color:var(--muted);font-size:17px}
+.tag{display:block;margin:6px 0 0;color:var(--muted);font-size:17px;font-weight:400;line-height:1.5;letter-spacing:normal}
 
 /* ---------- links ---------- */
 .links{list-style:none;margin:0 0 44px;padding:0;display:grid;gap:12px}
@@ -174,8 +174,8 @@ footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted)}
   <header>
     <div class="avatar" id="avatar" aria-hidden="true">♞</div>
     <div>
-      <h1>blunderellaman</h1>
-      <p class="tag">Chess on stream. Blunders included.</p>
+      <h1>blunderellaman
+        <span class="tag">Chess on stream. Blunders included.</span></h1>
     </div>
   </header>
 
