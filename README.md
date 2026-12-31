@@ -9,6 +9,7 @@ Hand-written static HTML. There is no build step and no server.
 |------|------------|
 | `site/index.html` | The link page and the rating tracker (reads the public chess.com API in the browser) |
 | `site/beacon.js` | Sends a view and each link tap as a request for `/t.gif` |
+| `site/privacy/` | The privacy policy. A change to the logs, the stats job, or the bot needs a change here |
 | `site/admin/` | Only redirects. The stats, the clips and the bot are in Megaphone now |
 | `site/404.html`, `site/robots.txt`, `site/sitemap.xml` | The usual |
 
