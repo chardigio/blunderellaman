@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy: blunderellaman</title>
+<!--
+  Three policies, one company. This is the policy of blunderellaman.com and the chess stream.
+  The two others are in the stardust-labs repo:
+    services/website_stardustlabs_dot_io/src/privacy/index.html  (stardustlabs.io)
+    services/website_strdst_dot_app/src/privacy/index.html       (STRDST)
+  A change to one of them probably means a change to the others: the company, the addresses, the
+  rights of a person, and the sections for Europe, for the US states and for children say the same
+  thing in each. Read the other files before you merge a change here.
+
+  Each statement comes from the code. A change to the access logs, to the stats job, or to what the
+  bot of the stream keeps needs a change here too. The page loads nothing from another host and it
+  has no beacon. test/privacy.test.js pins this.
+-->
+<meta name="description" content="What data blunderellaman.com and the blunderellaman chess stream collect, how we use it, and how you ask us to delete it.">
+<link rel="canonical" href="https://blunderellaman.com/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blunderellaman.com/privacy/">
+<meta property="og:title" content="blunderellaman: privacy policy">
+<meta property="og:description" content="What data blunderellaman.com and the chess stream collect, and how you ask us to delete it.">
+<meta name="theme-color" content="#16133A">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♞</text></svg>">
+<style>
+:root{
+  --ink:#16133A;--panel:#1E1A4A;--line:#3A3478;
+  --text:#F6F4FF;--muted:#B4ADE0;--pink:#FF4F9A;--link:#FF8ABD;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{
+  margin:0;background:var(--ink);color:var(--text);
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px;line-height:1.6;
+  overflow-wrap:anywhere; /* a long address must wrap, never push a phone sideways */
+}
+main{
+  max-width:680px;margin:0 auto;
+  padding:calc(28px + env(safe-area-inset-top,0px)) 20px calc(48px + env(safe-area-inset-bottom,0px));
+}
+a{color:var(--link);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.home{display:inline-block;padding:8px 0;font-weight:700;text-decoration:none}
+h1{margin:20px 0 4px;font-size:clamp(34px,9vw,48px);font-weight:800;line-height:1.05;letter-spacing:-.03em}
+.updated{margin:0 0 28px;color:var(--muted);font-size:15px}
+h2{margin:0 0 12px;font-size:23px;line-height:1.25;letter-spacing:-.015em}
+h3{margin:22px 0 6px;font-size:18px}
+p,ul,ol{margin:0 0 16px}
+ul,ol{padding-left:22px}
+li+li{margin-top:8px}
+section{margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.box{padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.box>:last-child{margin-bottom:0}
+.contents{margin-top:28px;font-size:16px}
+.contents h2{font-size:18px}
+dl{margin:0 0 16px}
+dt{font-weight:700}
+dd{margin:2px 0 14px;color:var(--muted)}
+address{font-style:normal}
+footer{margin-top:40px;text-align:center;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="/">♞ blunderellaman</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated December 31, 2026</p>
+
+  <div class="box">
+    <h2>In short</h2>
+    <ul>
+      <li>This website has no accounts, no forms, no cookies and no advertising trackers. We count visits and link taps ourselves.</li>
+      <li>After a stream, our software reads the Twitch chat to find good moments for clips. It also reads the lists of subscribers, gifts and bits.</li>
+      <li>We do not sell personal data. To have your data deleted, email <a href="mailto:privacy@stardustlabs.io">privacy@stardustlabs.io</a>.</li>
+    </ul>
+  </div>
+
+  <nav class="contents" aria-labelledby="contents-title">
+    <h2 id="contents-title">Contents</h2>
+    <ol>
+      <li><a href="#who-we-are">Who we are, and what this covers</a></li>
+      <li><a href="#website">When you visit the website</a></li>
+      <li><a href="#stream">When you take part in the stream</a></li>
+      <li><a href="#how-we-use">How we use your data</a></li>
+      <li><a href="#sharing">Who gets your data</a></li>
+      <li><a href="#retention">How long we keep data</a></li>
+      <li><a href="#choices">Your choices and rights</a></li>
+      <li><a href="#europe">People in the EEA, the UK and Switzerland</a></li>
+      <li><a href="#us-states">Privacy rights in US states</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="who-we-are">
+    <h2>1. Who we are, and what this covers</h2>
+    <p>blunderellaman is a chess stream. Stardust Labs LLC ("we" or "us"), a limited liability company in New York, United States, runs this website and the software behind the stream. It is the controller of the personal data in this policy.</p>
+    <p>This policy covers the website blunderellaman.com, the data that our software reads from the stream and its social accounts, and the messages that you send us.</p>
+    <p>Twitch, YouTube, TikTok, Instagram and chess.com are separate companies. What you do there is also under their own privacy policies.</p>
+  </section>
+
+  <section id="website">
+    <h2>2. When you visit the website</h2>
+    <ul>
+      <li><strong>Access logs.</strong> For each request, our host writes your IP address, the time, the address of the page or file, the page that sent you, and the details that your browser sends (for example, its name and version).</li>
+      <li><strong>Visit counts.</strong> The home page tells our server that it opened, which website you came from, the tag in the link that you used, and which links you tap. We count these from the access logs.</li>
+      <li><strong>Visitor codes.</strong> To count a visitor one time, we make a code from your IP address and your browser details. The code does not show your IP address, but it is the same each time you visit with the same address and browser.</li>
+      <li><strong>Short links.</strong> A link that starts with blunderellaman.com/l/ sends you to a different page. We count the taps on it for each day. The request is also in the access logs.</li>
+      <li><strong>Other companies.</strong> The home page loads its font from Google Fonts, and the ratings, the recent games and the profile picture from chess.com. Your browser then sends your IP address to these companies. This page loads nothing from other companies.</li>
+    </ul>
+    <p>The website sets no cookies.</p>
+  </section>
+
+  <section id="stream">
+    <h2>3. When you take part in the stream</h2>
+    <ul>
+      <li><strong>Twitch chat.</strong> After a stream, our software reads the replay of the chat: the Twitch names and the messages. It uses them to find good moments for clips, and to count the messages and the people who chat.</li>
+      <li><strong>Subscribers, gifts and bits.</strong> Our software reads from Twitch who subscribes, at which tier, who gives gift subscriptions, and who gives the most bits. It uses this to estimate what the stream earns. Only the people who run the stream get this report.</li>
+      <li><strong>Records of the software.</strong> The software keeps a record of its work. The record can contain parts of the chat and of the reports, with Twitch names.</li>
+      <li><strong>Clips.</strong> We cut short videos from the stream and publish them. A clip shows what was on the stream, and this can include your name in an alert or your message, if it was read aloud.</li>
+      <li><strong>Comments.</strong> For our posts on some social platforms, our software collects the text of the public comments and a link to each one, so that we can answer. We do not save the name of the writer as a separate item.</li>
+    </ul>
+    <h3>When you write to us</h3>
+    <p>We keep your address, your name if you give it, and your message.</p>
+  </section>
+
+  <section id="how-we-use">
+    <h2>4. How we use your data</h2>
+    <p>We use your data to:</p>
+    <ul>
+      <li>send you the pages of this website, and keep it safe;</li>
+      <li>learn how many people visit and which links they use;</li>
+      <li>make clips of the stream, and see how the stream does;</li>
+      <li>answer your comments, your messages and your requests;</li>
+      <li>obey the law.</li>
+    </ul>
+    <p>We do not use your data to show you advertising.</p>
+  </section>
+
+  <section id="sharing">
+    <h2>5. Who gets your data</h2>
+    <p>These companies run parts of our work for us:</p>
+    <dl>
+      <dt>Amazon Web Services</dt>
+      <dd>Hosts the website, the logs, the counts, the clips and the records of our software.</dd>
+      <dt>Anthropic</dt>
+      <dd>Its AI model, Claude, does the work of our software. It gets the chat, the names and the reports that section 3 describes.</dd>
+      <dt>Google and Squarespace</dt>
+      <dd>Handle our email. They get the emails that you send us.</dd>
+    </dl>
+    <p>Google (for Google Fonts) and chess.com get your IP address from your browser, as section 2 explains. Clips are public on the platforms where we post them.</p>
+    <p>We also share personal data when the law requires it, when we must protect the rights, property or safety of people, or as part of a merger, a sale or another transfer of our business. This policy then continues to apply to your data.</p>
+    <p><strong>We do not sell personal data, and we do not share it for advertising across apps and websites.</strong></p>
+  </section>
+
+  <section id="retention">
+    <h2>6. How long we keep data</h2>
+    <dl>
+      <dt>Access logs, with your IP address</dt>
+      <dd>100 days. Then they are deleted automatically.</dd>
+      <dt>Visit counts and visitor codes</dt>
+      <dd>No fixed end date.</dd>
+      <dt>Records of our software, with parts of the chat and Twitch names</dt>
+      <dd>No fixed end date. We delete your data from them when you ask.</dd>
+      <dt>Comments under our posts</dt>
+      <dd>30 days at most. We delete the text and the link earlier if we see that the comment is gone.</dd>
+      <dt>Clips</dt>
+      <dd>For as long as they are published, or until we remove them.</dd>
+      <dt>Your messages to us</dt>
+      <dd>For as long as we need them to answer you and to keep a record of what we agreed, or until you ask us to delete them.</dd>
+    </dl>
+  </section>
+
+  <section id="choices">
+    <h2>7. Your choices and rights</h2>
+    <p>To get a copy of your data, or to correct or delete it, email <a href="mailto:privacy@stardustlabs.io">privacy@stardustlabs.io</a>. Tell us your Twitch name if your request is about the stream. You can also ask us to remove a clip that shows your name or your message.</p>
+    <p>We answer within 30 days. We can ask you to show that the account or the address is yours.</p>
+    <p>A message that you delete on Twitch can still be in our records if our software read it before. Ask us, and we will delete it.</p>
+  </section>
+
+  <section id="europe">
+    <h2>8. People in the EEA, the UK and Switzerland</h2>
+    <p>We use your personal data on these legal bases:</p>
+    <ul>
+      <li><strong>Our legitimate interests:</strong> the delivery and the security of this website, the visit counts, the clips and the reports of the stream, and answers to the people who write to us. You can object to this use.</li>
+      <li><strong>Legal obligations:</strong> for example, answers to lawful requests.</li>
+    </ul>
+    <p>You have the right to get a copy of your personal data, and to correct it, delete it, limit its use, object to its use, and get it in a format that you can move to another service. To use these rights, email <a href="mailto:privacy@stardustlabs.io">privacy@stardustlabs.io</a>. You can also complain to the data protection authority in your country.</p>
+    <p>We keep your data in the United States, where the data protection law can be different from the law in your country. Where the law requires it, we use safeguards such as the standard contractual clauses of the European Commission.</p>
+  </section>
+
+  <section id="us-states">
+    <h2>9. Privacy rights in US states</h2>
+    <p>Some US states (for example, California, Colorado, Connecticut and Virginia) give their residents privacy rights. Depending on where you live, you can ask to know what personal data we have about you, to get a copy, to correct it, and to delete it. You can also opt out of the sale of personal data, targeted advertising and some profiling.</p>
+    <p>We do not sell personal data, we do not share it for targeted advertising, and we do not use it for profiling that has legal or similar effects on you. To use your rights, email <a href="mailto:privacy@stardustlabs.io">privacy@stardustlabs.io</a>. We will not treat you differently because you used them. If we say no to your request, you can appeal: reply to our answer and tell us why.</p>
+  </section>
+
+  <section id="children">
+    <h2>10. Children</h2>
+    <p>This website and the stream are not for children under 13. We do not knowingly collect personal data from them. If you think that a child under 13 gave us personal data, email <a href="mailto:privacy@stardustlabs.io">privacy@stardustlabs.io</a> and we will delete it.</p>
+  </section>
+
+  <section id="security">
+    <h2>11. Security</h2>
+    <p>We protect your data with encryption in transit (HTTPS) and access controls. No service is completely secure. If a security breach affects your personal data, we will tell you as the law requires.</p>
+  </section>
+
+  <section id="changes">
+    <h2>12. Changes to this policy</h2>
+    <p>We will put each change on this page and change the date at the top.</p>
+  </section>
+
+  <section id="contact">
+    <h2>13. Contact us</h2>
+    <address class="box">
+      Stardust Labs LLC<br>
+      28 Dutchess Terrace<br>
+      Beacon, NY 12508, United States<br>
+      Privacy: <a href="mailto:privacy@stardustlabs.io">privacy@stardustlabs.io</a><br>
+      Everything else: <a href="mailto:legal@stardustlabs.io">legal@stardustlabs.io</a>
+    </address>
+  </section>
+
+  <footer><a href="/">Back to blunderellaman.com</a></footer>
+</main>
+</body>
+</html>
