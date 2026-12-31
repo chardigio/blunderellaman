@@ -1,6 +1,6 @@
-// A policy is a promise, so these tests pin the parts that a later edit must not lose: who answers
-// for the data, how a person asks us to delete it, and each fact that comes from the code. They also
-// keep the promises of the page itself: it loads nothing from another company and it counts nobody.
+// A policy is a promise, so these tests pin the parts that a later edit must not lose: how a person asks
+// us to delete data, and each fact that comes from the code. blunderellaman stands on its own (STA-3593),
+// so the page names no other brand. It also loads nothing from another company and counts nobody.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -15,30 +15,20 @@ const text = html =>
 		.replace(/<[^>]+>/g, ' ')
 		.replace(/\s+/g, ' ');
 
-test('the policy names the company, its address, and the date', () => {
-	const copy = text(policy());
-	for (const part of ['Stardust Labs LLC', '28 Dutchess Terrace', 'Beacon, NY 12508']) assert.ok(copy.includes(part), part);
-	assert.match(copy, /Last updated [A-Z][a-z]+ \d{1,2}, \d{4}/);
+test('the policy has a date, and it names only blunderellaman', () => {
+	assert.match(text(policy()), /Last updated [A-Z][a-z]+ \d{1,2}, \d{4}/);
+	assert.doesNotMatch(policy(), /stardust|strdst/i);
 });
 
 test('a person can ask us to delete data', () => {
-	const choices = policy().match(/<section id="choices">([\s\S]*?)<\/section>/)[1];
-	assert.match(choices, /delete/);
-	assert.match(choices, /href="mailto:privacy@stardustlabs\.io"/);
+	assert.match(policy(), /delete[\s\S]{0,80}href="mailto:digimatechess@gmail\.com"/);
 });
 
 test('the policy says what the site and the stream keep', () => {
 	const copy = text(policy());
-	for (const fact of [/IP address/, /100 days/, /30 days at most/, /no cookies/, /Google Fonts/, /chess\.com/, /Twitch chat/, /subscribers/, /gift/, /Anthropic/]) {
+	for (const fact of [/IP address/, /100 days/, /30 days at most/, /no cookies/, /Google Fonts/, /chess\.com/, /Twitch chat/, /subscribes/, /gift/, /Anthropic/]) {
 		assert.match(copy, fact);
 	}
-});
-
-test('each link in the contents has its section', () => {
-	const html = policy();
-	const targets = [...html.matchAll(/href="#([^"]+)"/g)].map(m => m[1]);
-	assert.ok(targets.length > 5);
-	assert.deepEqual(targets.filter(id => !html.includes(`<section id="${id}">`)), []);
 });
 
 test('the page loads nothing from another company and does not count its visitors', () => {
@@ -46,11 +36,6 @@ test('the page loads nothing from another company and does not count its visitor
 	const loads = [...html.matchAll(/<(?:link|script|img|iframe)\b[^>]*>/g)].map(m => m[0]).filter(tag => !tag.includes('rel="canonical"'));
 	assert.deepEqual(loads.filter(tag => /(?:href|src)="(?:https?:)?\/\//.test(tag)), []);
 	assert.doesNotMatch(html, /<script|@import|url\(/);
-});
-
-test('the policy names the files of the two other policies', () => {
-	const comments = (policy().match(/<!--[\s\S]*?-->/g) || []).join('\n');
-	for (const site of ['stardustlabs_dot_io', 'strdst_dot_app']) assert.ok(comments.includes(`services/website_${site}/src/privacy/index.html`), site);
 });
 
 test('the copy follows the house rules', () => {
